@@ -1,11 +1,10 @@
 # BinBeep
-BinBeep is our stock counting app for shops, stores and warehouses. BinBeep Lite counts one bin at a time. BinBeep counts the whole store.
+BinBeep is our stock counting app for shops, stores and warehouses. BinBeep Lite counts and sends one bin at a time. BinBeep counts the whole store.
 
 # What BinBeep does
 - Counts as many bins as you need, and keeps your earlier counts
 - Reads barcodes with the scan button of a BlueBird S10 handheld, or with the phone camera
-- Makes an Excel file with every bin, the total for each bin and the total for each item
-- Sends the file to a computer by Wi-Fi or Bluetooth
+- Puts all bins in one Excel file, with the total for each bin and for each item
 - Warns you when an item was already scanned
 - Lets you choose which barcode types the camera reads
 - Keeps a backup of your counts on the device
