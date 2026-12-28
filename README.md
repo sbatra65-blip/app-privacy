@@ -1,11 +1,12 @@
 # App pages
 
-Public pages for the BinBeep Lite app.
+Public pages for the BinBeep and BinBeep Lite apps.
 
 | File | What it is | Address |
 | --- | --- | --- |
 | `index.html` | BinBeep Lite privacy policy | https://sbatra65-blip.github.io/app-privacy/ |
 | `binbeep.txt` | Text of the "About BinBeep" page in the app | https://sbatra65-blip.github.io/app-privacy/binbeep.txt |
+| `binbeep-terms.html` | BinBeep customer terms, opened from the app | https://sbatra65-blip.github.io/app-privacy/binbeep-terms.html |
 
 ## Change the BinBeep text
 
@@ -17,3 +18,6 @@ Keep prices, web links and words such as buy, upgrade or download out of `binbee
 lead people to a payment outside Google Play.
 
 Do not rename this repository or these files, because the app and the Google Play listing use their addresses.
+
+The BinBeep app carries its own copy of the customer terms. When `binbeep-terms.html` changes, change the copy in the app
+as well.
