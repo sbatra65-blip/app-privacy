@@ -6,6 +6,7 @@ Public pages for the BinBeep and BinBeep Lite apps.
 | --- | --- | --- |
 | `index.html` | BinBeep Lite privacy policy | https://sbatra65-blip.github.io/app-privacy/ |
 | `binbeep.txt` | Text of the "About BinBeep" page in the app | https://sbatra65-blip.github.io/app-privacy/binbeep.txt |
+| `binbeep-privacy.html` | BinBeep privacy policy, same words as in the app | https://sbatra65-blip.github.io/app-privacy/binbeep-privacy.html |
 | `binbeep-terms.html` | BinBeep customer terms, opened from the app | https://sbatra65-blip.github.io/app-privacy/binbeep-terms.html |
 
 ## Change the BinBeep text
